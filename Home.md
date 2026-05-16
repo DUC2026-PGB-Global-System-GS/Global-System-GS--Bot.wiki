@@ -3,9 +3,9 @@
 Welcome to the official project documentation for our Telegram Bot solution. This bot is developed as part of the Software Project Development course (2026).
 
 ## 🚀 Quick Links
-* **Live Bot:** [[t.me/YourBotHandle](https://t.me/YourBotHandle](https://t.me/Smart_Delivery_Asst_bot))
-* **Project Board:** [[Link to GitHub Project](https://github.com/DUC2026-PGB-Global-System-GS)
-* **Team Organization:** [[Link to GitHub Org](https://github.com/DUC2026-PGB-Global-System-GS/Global-System-GS--Bot/issues)
+* **Live Bot:** [t.me/YourBotHandle](https://t.me/YourBotHandle](https://t.me/Smart_Delivery_Asst_bot))
+* **Project Board:** [Link to GitHub Project](https://github.com/DUC2026-PGB-Global-System-GS)
+* **Team Organization:** [Link to GitHub Org](https://github.com/DUC2026-PGB-Global-System-GS/Global-System-GS--Bot/issues)
 
 ## 📋 Project Summary
 * **Selected Scenario:** [Bakong-Integrated Micro-Vendor]
