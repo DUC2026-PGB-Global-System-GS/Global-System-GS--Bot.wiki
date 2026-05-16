@@ -17,4 +17,4 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 | :--- | :--- | :--- |
 | Neang Nann | Project Manager | Planning, Wiki, and Issues |
 | Kong Barang & Bav Channa & Ny Net | Lead Developer | Bot Logic and API Integration |
-| Yeng Thavy |a QA / Tester | Bug Hunting and User Feedback |
+| Yeng Thavy |QA / Tester | Bug Hunting and User Feedback |
