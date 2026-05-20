@@ -1,34 +1,20 @@
-# Delivery Assistant - Project Dashboard
+# [Virtual Company Name] - Project Dashboard
 
 Welcome to the official project documentation for our Telegram Bot solution. This bot is developed as part of the Software Project Development course (2026).
 
----
-
 ## 🚀 Quick Links
-
-- **Live Bot:** [Smart Delivery Assistant Bot](https://t.me/Smart_Delivery_Asst_bot)
-- **Project Board:** [GitHub Project](https://github.com/DUC2026-PGB-Global-System-GS)
-- **Team Organization:** [GitHub Issues](https://github.com/DUC2026-PGB-Global-System-GS/Global-System-GS--Bot/issues)
-
----
+* **Live Bot:** [t.me/YourBotHandle](https://t.me/YourBotHandle)
+* **Project Board:** [Link to GitHub Project]
+* **Team Organization:** [Link to GitHub Org]
 
 ## 📋 Project Summary
-
-| Item | Description |
-|---|---|
-| **Selected Scenario** | Bakong-Integrated Micro-Vendor |
-| **Mission** | To solve delivery and order management problems for SMEs using automated Telegram workflows |
-| **Tech Stack** | Python + MySQL + Railway/Render |
-
----
+* **Selected Scenario:** [Insert Scenario Name, e.g., Bakong-Integrated Micro-Vendor]
+* **Mission:** To solve [Main Problem] for [Target SME] using automated Telegram workflows.
+* **Tech Stack:** [Language] + [Database] + [Hosting Provider]
 
 ## 👥 The Team
-
 | Name | Role | Primary Responsibility |
-|---|---|---|
-| Neang Nann | Project Manager | Planning, Wiki, and Issues |
-| Kong Barang & Bav Channa & Ny Net | Lead Developer | Bot Logic and API Integration |
-| Yeng Thavy | QA / Tester | Bug Hunting and User Feedback |
-
----
-
+| :--- | :--- | :--- |
+| Student A | Project Manager | Planning, Wiki, and Issues |
+| Student B | Lead Developer | Bot Logic and API Integration |
+| Student C | QA / Tester | Bug Hunting and User Feedback |
