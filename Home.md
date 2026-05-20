@@ -4,9 +4,8 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 
 ## 🚀 Quick Links
 * **Live Bot:** [t.me/YourBotHandle](https://t.me/YourBotHandle)
-* **Project Board:** [Link to GitHub Project]
-* **Team Organization:** [https://github.com/DUC2026-PGB-Global-System-GS/Global-System-GS--Bot
-
+* **Project Board:** [[https://github.com/orgs/DUC2026-PGB-Global-System-GS/projects/1/views/6
+* **Team Organization:** [[https://github.com/orgs/DUC2026-PGB-Global-System-GS/projects/1
 ## 📋 Project Summary
 * **Selected Scenario:** [Insert Scenario Name, e.g., Bakong-Integrated Micro-Vendor]
 * **Mission:** To solve [Main Problem] for [Target SME] using automated Telegram workflows.
