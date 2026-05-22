@@ -1,4 +1,4 @@
-# 🤖 [ដាក់ឈ្មោះក្រុមហ៊ុនរបស់អ្នក] - Project Dashboard
+# Project Dashboard
 
 Welcome to the official project documentation for our Telegram Bot solution. This bot is developed as part of the Software Project Development course (2026).
 
