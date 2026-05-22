@@ -14,11 +14,11 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 
 ## 📋 Project Summary
 
-* **Selected Scenario:** [ដាក់ឈ្មោះ Scenario ឧទាហរណ៍៖ Bakong-Integrated Micro-Vendor]
-* **Mission:** To solve [ដាក់បញ្ហាចម្បង] for [ដាក់ឈ្មោះក្រុមអាជីវកម្ម SME គោលដៅ] using automated Telegram workflows.
-* **Tech Stack:** [ភាសា programming] + [Database] + [Hosting Provider]
+## 📋 Project Summary
 
----
+* **Selected Scenario:** Automated Dispatching for Micro-Vendors and Delivery Drivers
+* **Mission:** To solve the delays and miscommunications in order dispatching for Micro-Vendors and Delivery Drivers using automated Telegram workflows.
+* **Tech Stack:** Node.js (Telegraf) / Python (python-telegram-bot) + PostgreSQL (Supabase) + Render / AWS
 
 ## 👥 The Team
 
