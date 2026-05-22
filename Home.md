@@ -24,6 +24,6 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
-| និស្សិត A | Project Manager | Planning, Wiki, and Issues |
-| និស្សិត B | Lead Developer | Bot Logic and API Integration |
-| និស្សិត C | QA / Tester | Bug Hunting and User Feedback |
+| Neang Nann | Project Manager | Planning, Wiki, and Issues |
+| Kong Barang / Ny Net / Bav Channa | Lead Developer | Bot Logic and API Integration |
+| Yeng Thavy | QA / Tester | Bug Hunting and User Feedback |
