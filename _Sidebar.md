@@ -1,4 +1,4 @@
-### 📋 ទំព័រគម្រោង / Project Pages
+### Project Pages
 
 * [[🏠 Home|Home]]
 * [[📅 Meeting Minutes|Meeting_minutes]]
