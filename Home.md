@@ -14,8 +14,6 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 
 ## 📋 Project Summary
 
-## 📋 Project Summary
-
 * **Selected Scenario:** Automated Dispatching for Micro-Vendors and Delivery Drivers
 * **Mission:** To solve the delays and miscommunications in order dispatching for Micro-Vendors and Delivery Drivers using automated Telegram workflows.
 * **Tech Stack:** Node.js (Telegraf) / Python (python-telegram-bot) + PostgreSQL (Supabase) + Render / AWS
