@@ -9,7 +9,7 @@
     3. Finalized Node.js as the backend language.
 * **Action Items:**
     * [Neang Nann] to finish the Wiki setup.
-    * [Name] to link the first 3 Issues to the Project Board.
+    * [Kong Barang] to link the first 3 Issues to the Project Board.
 
 ---
 *(Add new entries at the top of this page every week)*
