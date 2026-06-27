@@ -11,7 +11,10 @@
 មូលដ្ឋានទិន្នន័យរបស់យើងត្រូវបានបង្កើតឡើងតាមរយៈ script ឈ្មោះ `schema.sql` ដែលស្ថិតនៅក្នុង `src/models/`។ នេះធានាថាការបង្កើត Database មានភាពត្រឹមត្រូវ និងអាចធ្វើស្វ័យប្រវត្តិកម្មបាន (មិនមែន GUI)។
 
 **កូដសម្រាប់បង្កើតតារាង (src/models/schema.sql):**
+
 ```meraid
+erDaigram
+
 // កូដសម្រាប់បង្កើត ERD
 Table users {
   user_id bigint [primary key]
