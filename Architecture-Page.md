@@ -42,4 +42,3 @@ erDiagram
         varchar status
         timestamp dispatch_date
     }
-date 6/27/2026
