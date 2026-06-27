@@ -11,6 +11,7 @@
 មូលដ្ឋានទិន្នន័យរបស់យើងត្រូវបានបង្កើតឡើងតាមរយៈ script ឈ្មោះ `schema.sql` ដែលស្ថិតនៅក្នុង `src/models/`។ នេះធានាថាការបង្កើត Database មានភាពត្រឹមត្រូវ និងអាចធ្វើស្វ័យប្រវត្តិកម្មបាន (មិនមែន GUI)។
 
 **កូដសម្រាប់បង្កើតតារាង (src/models/schema.sql):**
+```sql
 -- src/models/schema.sql
 -- រចនាសម្ព័ន្ធ Database សម្រាប់ Delivery Telegram Bot
 CREATE TABLE IF NOT EXISTS users (
