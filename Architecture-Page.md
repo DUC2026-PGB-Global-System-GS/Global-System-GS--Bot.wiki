@@ -12,38 +12,34 @@
 
 **កូដសម្រាប់បង្កើតតារាង (src/models/schema.sql):**
 
-```meraid
-erDaigram
+```mermaid
+erDiagram
+    users ||--o{ orders : "places"
 
-// កូដសម្រាប់បង្កើត ERD
-Table users {
-  user_id bigint [primary key]
-  username varchar
-  first_name varchar
-  phone varchar
-  registered_date timestamp
-}
+    users {
+        bigint user_id PK
+        varchar username
+        varchar first_name
+        varchar phone
+        timestamp registered_date
+    }
 
-Table orders {
-  order_id serial [primary key]
-  user_id bigint
-  item_name varchar
-  status varchar
-  order_date timestamp
-}
+    orders {
+        serial order_id PK
+        bigint user_id FK
+        varchar item_name
+        varchar status
+        timestamp order_date
+    }
 
-Table dispatches {
-  dispatch_id serial [primary key]
-  driver_id bigint
-  customer_phone varchar
-  customer_id bigint
-  item_details text
-  customer_location varchar
-  status varchar
-  dispatch_date timestamp
-}
-
-Ref: users.user_id < orders.user_id 
-// ទំនាក់ទំនង One-to-Many
-```
+    dispatches {
+        serial dispatch_id PK
+        bigint driver_id
+        varchar customer_phone
+        bigint customer_id
+        text item_details
+        varchar customer_location
+        varchar status
+        timestamp dispatch_date
+    }
 date 6/27/2026
