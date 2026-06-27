@@ -1,4 +1,4 @@
-# 🧪 ឯកសារបច្ចេកទេស៖ ការធានាគុណភាពប្រព័ន្ធ (QA) និងការដាក់ពង្រាយលើ Staging Server
+#  ឯកសារបច្ចេកទេស៖ ការធានាគុណភាពប្រព័ន្ធ (QA) និងការដាក់ពង្រាយលើ Staging Server
 
 **ឈ្មោះគម្រោង៖** Global-System Automation Bot  
 **ប្រភេទទិន្នន័យ/ប្រព័ន្ធ៖** Asynchronous Telegram Bot (Python / Aiogram)  
